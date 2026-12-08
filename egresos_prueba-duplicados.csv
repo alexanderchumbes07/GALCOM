@@ -1,0 +1,4 @@
+﻿tipoDocumento,numeroDocumento,proveedor,fecha,subtotal,impuesto,montoTotal,documentoAsociado,motivo,bancoId
+FACTURA,F001-00401,Proveedor CSV Uno SAC,2026-08-18,100.00,18.00,118.00,OC-401,Compra de materiales,
+BOLETA,B001-00402,Proveedor CSV Dos,2026-08-18,80.00,0.00,80.00,OC-402,Servicio de limpieza,
+FACTURA,F001-00350,Servicios Eléctricos del Norte SAC,2026-08-18,500.00,90.00,590.00,OS-2026-018,Comprobante duplicado,

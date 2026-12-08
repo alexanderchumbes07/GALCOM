@@ -1,0 +1,3 @@
+﻿tipoDocumento,numeroDocumento,proveedor,fecha,subtotal,impuesto,montoTotal,documentoAsociado,motivo,bancoId
+FACTURA,F001-00501,Servicios Tecnicos Andinos SAC,2026-08-18,200.00,36.00,236.00,OC-501,Mantenimiento preventivo,
+BOLETA,B001-00502,Comercial La Alameda EIRL,2026-08-18,150.00,0.00,150.00,OC-502,Compra de utiles de oficina,

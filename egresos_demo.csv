@@ -1,0 +1,4 @@
+﻿tipoDocumento,numeroDocumento,proveedor,fecha,subtotal,impuesto,montoTotal,documentoAsociado,motivo,bancoId
+FACTURA,F001-00901,Seguridad Integral del Norte SAC,2026-08-18,300.00,54.00,354.00,OS-901,Servicio de vigilancia,
+BOLETA,B001-00902,Distribuidora San Marcos EIRL,2026-08-18,120.00,0.00,120.00,OC-902,Compra de materiales de limpieza,
+RECIBO,R001-00903,Tecnologia Comercial Trujillo SAC,2026-08-18,250.00,45.00,295.00,OS-903,Mantenimiento de equipos informaticos,
