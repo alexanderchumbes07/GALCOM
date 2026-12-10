@@ -445,7 +445,7 @@ VALUES
 (3,  'SOC-003', '70123453', 'Rosa',      'Huanca Quispe',         '965432109', 'rosa.huanca@galcom.pe',       'A-003', 2, '1990-01-10', 1),
 (4,  'SOC-004', '70123454', 'Luis',      'Sánchez Pérez',         '954321098', 'luis.sanchez@galcom.pe',      'A-004', 2, '1982-12-03', 1),
 (5,  'SOC-005', '70123455', 'Ana',       'Flores Ríos',           '943210987', 'ana.flores@galcom.pe',        'A-005', 3, '1994-06-17', 1),
-(6,  'SOC-006', '70123456', 'Alexander', 'Chunmbes Lizarraga',     '916284243', 'yancarlos.calderon@galcom.pe','A-006', 2, '1990-05-22', 1),
+(6,  'SOC-006', '70123456', 'Alexander', 'Chunmbes Lizarraga',     '994219958', 'alexander.chumbes@galcom.pe','A-006', 2, '2007-07-24', 1),
 (7,  'SOC-007', '70123457', 'Pamela',    'Ascoy Benites',         '915985215', 'pamela.ascoy@galcom.pe',      'A-007', 1, '1990-08-08', 1),
 (8,  'SOC-008', '70123458', 'Jennyfer',  'Benites Rodríguez',     '951852456', 'jennyfer.benites@galcom.pe',  'A-008', 3, '1992-07-20', 1),
 (9,  'SOC-009', '70123459', 'Ricardo',   'Torres Salazar',        '912345678', 'ricardo.torres@galcom.pe',    'A-009', 2, '1989-10-11', 1),
